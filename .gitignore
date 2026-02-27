@@ -1,0 +1,71 @@
+# ================================
+# Obsidian 临时文件
+# ================================
+
+# Obsidian 工作空间（包含窗口布局等，通常不需要共享）
+.obsidian/workspace.json
+
+# Obsidian 图谱缓存
+.obsidian/graph-cache.json
+
+# Obsidian 插件数据
+.obsidian/plugins/*/data.json
+.obsidian/plugins/*/main.js
+.obsidian/plugins/*/manifest.json
+
+# ================================
+# 系统文件
+# ================================
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+.directory
+
+# ================================
+# 编辑器文件
+# ================================
+
+# VS Code
+.vscode/settings.json.local
+.vscode/tasks.json.local
+
+# 其他编辑器
+*.swp
+*.swo
+*~
+
+# ================================
+# 临时文件
+# ================================
+
+# 日志文件
+*.log
+
+# 临时备份
+*.bak
+*.backup
+*.tmp
+
+# ================================
+# Notion 相关（可选）
+# ================================
+
+# Notion Enhanced 插件缓存
+.notion-cache/
+
+# ================================
+
+# 注意：
+# - 保留 .obsidian/*.json 配置文件，以便其他人可以直接使用
+# - 如果不想共享 Obsidian 配置，可以取消下面这行的注释
+# .obsidian/
