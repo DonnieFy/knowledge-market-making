@@ -1,7 +1,11 @@
 .claude/
+.codex/
+.venv/
 .obsidian/workspace
 .obsidian/workspace-mobile
 .DS_Store
 *.tmp
 *.bak
 __pycache__/
+graphify-out/
+.graphify_python
